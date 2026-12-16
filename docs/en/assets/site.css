@@ -1,0 +1,82 @@
+@font-face {
+  font-family: 'Figtree'; font-style: normal; font-weight: 300 900; font-display: swap;
+  src: url('fonts/figtree-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Figtree'; font-style: normal; font-weight: 300 900; font-display: swap;
+  src: url('fonts/figtree-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Colours from redmine-friendly/brand, tokens/brand.css */
+:root {
+  --md-text-font: Figtree, system-ui, sans-serif;
+  --md-code-font: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --md-primary-fg-color: #142B49;
+  --md-primary-fg-color--light: #203C5D;
+  --md-primary-fg-color--dark: #142B49;
+  --md-primary-bg-color: #FFFFFF;
+  --md-primary-bg-color--light: #FFC0BC;
+}
+[data-md-color-scheme="default"] {
+  --md-default-fg-color: #142B49;
+  --md-default-fg-color--light: #52647A;
+  --md-typeset-color: #142B49;
+  --md-typeset-a-color: #C93630;
+  --md-accent-fg-color: #A12722;
+  --md-accent-fg-color--transparent: #C936301A;
+  --md-code-bg-color: #F2F5F9;
+  --md-code-fg-color: #142B49;
+  --md-footer-bg-color: #142B49;
+  --md-footer-bg-color--dark: #0E2038;
+  --rf-line: #DDE4EC;
+  --rf-soft: #F2F5F9;
+}
+[data-md-color-scheme="slate"] {
+  --md-hue: 213;
+  --md-default-bg-color: #142B49;
+  --md-default-fg-color: #FFFFFF;
+  --md-default-fg-color--light: #FFC0BC;
+  --md-typeset-color: #FFFFFF;
+  --md-typeset-a-color: #FFC0BC;
+  --md-accent-fg-color: #FFFFFF;
+  --md-accent-fg-color--transparent: #FFFFFF1A;
+  --md-code-bg-color: #203C5D;
+  --md-code-fg-color: #FFFFFF;
+  --md-footer-bg-color: #0E2038;
+  --md-footer-bg-color--dark: #0E2038;
+  --rf-line: #35527A;
+  --rf-soft: #203C5D;
+}
+.md-header, .md-tabs { background: #142B49; }
+.md-tabs__item--active .md-tabs__link { text-decoration: underline; text-decoration-color: #FF6058; text-decoration-thickness: 3px; text-underline-offset: .5em; }
+.md-typeset h1 { color: inherit; font-weight: 700; }
+.md-typeset h2, .md-typeset h3 { font-weight: 700; }
+.md-content .md-typeset a:not(.md-button, .headerlink, .glightbox, .rf-card) { text-decoration: underline; text-underline-offset: .18em; }
+.md-typeset .md-button { border-radius: .4rem; margin: 0 .3rem .4rem 0; }
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary) { border-color: #FFC0BC; color: #fff; }
+.md-typeset .md-button--primary { background: #C93630; border-color: #C93630; color: #fff; }
+.md-typeset .md-button--primary:hover { background: #A12722; border-color: #A12722; color: #fff; }
+
+/* Keep the heading of the contents neutral */
+.md-nav--secondary .md-nav__title { color: var(--md-default-fg-color); }
+
+/* Screenshots */
+.md-typeset img[src*="images/"] { border: 1px solid var(--rf-line); border-radius: .4rem; display: block; margin: 1em auto; }
+.md-typeset img.phone { max-width: 260px; }
+.md-typeset img.narrow { max-width: 302px; }
+.md-typeset .phones { display: flex; flex-wrap: wrap; gap: 1rem; }
+.md-typeset .phones p { display: contents; }
+.md-typeset .phones a { flex: 0 1 230px; }
+
+/* Home page */
+.rf-lead { font-size: 1rem; max-width: 34rem; }
+.rf-cards { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin: 1.2em 0; }
+.md-typeset a.rf-card { background: var(--rf-soft); border: 1px solid var(--rf-line); border-radius: .5rem; color: inherit; display: block; padding: .9rem 1rem; }
+.md-typeset a.rf-card:hover { border-color: var(--md-typeset-a-color); color: inherit; }
+.rf-card img { display: block; height: 32px; margin-bottom: .5rem; width: 32px; }
+.rf-card strong { display: block; font-size: .85rem; }
+.rf-card .on-dark { display: none; }
+[data-md-color-scheme="slate"] .rf-card .on-dark { display: block; }
+[data-md-color-scheme="slate"] .rf-card .on-light { display: none; }

@@ -1,0 +1,137 @@
+site_name: Redmine Friendly
+site_url: https://redmine-friendly.github.io/
+site_description: Documentation of the Redmine Friendly theme and plugins for Redmine 6.
+repo_url: https://github.com/redmine-friendly
+repo_name: redmine-friendly
+copyright: >-
+  Text CC BY 4.0, code samples MIT. Redmine Friendly is an independent community project,
+  not affiliated with or endorsed by the Redmine project.
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  logo: assets/mark-dark.svg
+  favicon: assets/favicon.svg
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+
+extra_css:
+  - assets/site.css
+
+extra:
+  generator: false
+
+plugins:
+  - search
+  - glightbox:
+      touchNavigation: true
+      width: auto
+      height: auto
+      zoomable: true
+  # Languages live in docs/<locale>/. To add Czech, create docs/cs/ and uncomment the block below.
+  # Pages and pictures that are missing there fall back to English.
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        # - locale: cs
+        #   name: "\u010Ce\u0161tina"
+        #   build: true
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+      - Installation: getting-started/installation.md
+      - Docker: getting-started/docker.md
+      - First setup: getting-started/first-setup.md
+      - Upgrade: getting-started/upgrade.md
+      - Uninstallation: getting-started/uninstallation.md
+      - Troubleshooting: getting-started/troubleshooting.md
+  - Theme:
+      - theme/index.md
+      - Installation: theme/installation.md
+      - Usage: theme/usage.md
+      - Customization: theme/customization.md
+      - Troubleshooting: theme/troubleshooting.md
+  - Support:
+      - support/index.md
+      - Installation: support/installation.md
+      - Working with issues: support/issues.md
+      - My page, projects, calendar: support/pages.md
+      - Settings: support/settings.md
+      - Troubleshooting: support/troubleshooting.md
+  - Checklists:
+      - checklists/index.md
+      - Installation: checklists/installation.md
+      - Usage: checklists/usage.md
+      - Settings: checklists/settings.md
+      - API: checklists/api.md
+      - Troubleshooting: checklists/troubleshooting.md
+  - My Work:
+      - my-work/index.md
+      - Installation: my-work/installation.md
+      - Usage: my-work/usage.md
+      - Timer and time logging: my-work/time.md
+      - Settings: my-work/settings.md
+      - Troubleshooting: my-work/troubleshooting.md
+  - Recurring Tasks:
+      - recurring-tasks/index.md
+      - Installation: recurring-tasks/installation.md
+      - Usage: recurring-tasks/usage.md
+      - Settings: recurring-tasks/settings.md
+      - Troubleshooting: recurring-tasks/troubleshooting.md
+  - Releases: releases.md
