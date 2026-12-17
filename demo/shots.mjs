@@ -110,6 +110,22 @@ await group('recurring', async () => {
     await p.evaluate(() => { const f = document.querySelector('.frt-field'); const panel = f.closest('.rf-form-side, .rf-more, details') || f.parentElement; panel.id = 'crop-me'; });
     await shot(p, 'recurring-field', { crop: '#crop-me' }); await p.setViewportSize({ width: 1480, height: 900 });
   });
+  // The list of a native select is drawn by the system and is missing in screenshots. With base-select the browser draws it in the page.
+  const pick = async (select) => {
+    await p.addStyleTag({ content: `${select}, ${select}::picker(select) { appearance: base-select; } ${select}::picker(select) { border: 1px solid #d5dae3; border-radius: 9px; background: #fff; padding: 4px; position-area: block-end span-inline-end; position-try: none; } ${select} option { padding: 5px 10px; }` });
+    await p.locator(select).click(); await wait(p, 400);
+  };
+  const form = async () => { await p.setViewportSize({ width: 1480, height: 1700 }); await go(p, '/projects/office/issues/new'); await p.locator('text=/^\\s*More options/').first().click(); };
+  await step('options', async () => { await form(); await pick('#friendly_recurrence_mode'); await shot(p, 'recurring-intervals', { crop: '.frt-field', below: 245, blur: false, keepMouse: true }); });
+  await step('units', async () => { await form(); await p.selectOption('#friendly_recurrence_mode', 'custom'); await p.fill('#friendly_recurrence_every', '2'); await pick('#friendly_recurrence_unit'); await shot(p, 'recurring-custom', { crop: '.frt-field', below: 142, blur: false, keepMouse: true }); });
+  await step('popup', async () => {
+    await p.setViewportSize({ width: 1280, height: 1000 }); await go(p, LIST); await p.locator('a.rf-new-issue:visible').click(); await wait(p, 1000);
+    await p.locator('.rf-qi-modal input[type=text]').first().fill('Check the fire extinguishers'); await p.click('#rf-qi-more-toggle');
+    await p.selectOption('#rf-qi-recurrence-mode', 'custom'); await p.fill('#rf-qi-recurrence-every', '3'); await p.selectOption('#rf-qi-recurrence-unit', 'months'); await wait(p, 300);
+    await p.locator('#rf-qi-recurrence-mode').scrollIntoViewIfNeeded(); await shot(p, 'recurring-quick-issue');
+  });
+  await step('stop', async () => { await p.setViewportSize({ width: 1480, height: 900 }); await go(p, '/issues/15'); await shot(p, 'recurring-stop', { crop: ['div.subject', '.frt-attributes'] }); });
+  await step('reject', async () => { await go(p, '/issues/15/edit'); await p.selectOption('#issue_status_id', { label: 'Rejected' }); await wait(p, 1500); await shot(p, 'recurring-end-notice', { crop: '.frt-close-notice' }); });
   await step('notice', async () => { await go(p, '/issues/15/edit'); await p.selectOption('#issue_status_id', { label: 'Closed' }); await wait(p, 1500); await p.locator('.frt-close-notice').scrollIntoViewIfNeeded(); await shot(p, 'recurring-close-notice'); });
   await step('closed', async () => {
     await p.locator('#issue-form input[type=submit][name=commit]').first().click(); await p.waitForLoadState('networkidle'); await wait(p, 600); await go(p, '/issues/15'); await shot(p, 'recurring-closed');

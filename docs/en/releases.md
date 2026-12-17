@@ -12,7 +12,7 @@ This documentation describes these versions:
 
 | Theme | Support | Checklists | My Work | Recurring Tasks |
 |---|---|---|---|---|
-| 0.11.1 | 0.26.0 | 0.6.0 | 0.8.1 | 0.2.0 |
+| 0.11.1 | 0.26.1 | 0.6.0 | 0.8.1 | 0.2.0 |
 
 To hear about new versions, choose **Watch > Custom > Releases** in the repository on GitHub.
 
