@@ -1,5 +1,5 @@
 ---
-title: Redmine Friendly
+title: Redmine Friendly – theme and plugins for Redmine 6
 hide:
   - navigation
   - toc

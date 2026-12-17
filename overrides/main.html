@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{# Home page: the title of the page alone, without the site name repeated after it. #}
+{% block htmltitle %}
+  {% if page and page.is_homepage and page.meta and page.meta.title %}
+    <title>{{ page.meta.title }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
