@@ -1,6 +1,6 @@
 # Theme installation
 
-Requirements: Redmine 6.0 or newer. There are no gems and no migrations.
+Requirements: Redmine 6.0, 6.1 or 7.0. There are no gems and no migrations.
 
 1. Unpack the [release zip](https://github.com/redmine-friendly/redmine_friendly_theme/releases/latest) into `REDMINE_ROOT/themes/`, or clone the repository under the right name:
 

@@ -60,8 +60,8 @@ REDMINE_ROOT/
     └── redmine_friendly/
 ```
 
-!!! note "Themes have moved in Redmine 6"
-    Redmine 6 reads themes from `REDMINE_ROOT/themes/`. The directory `public/themes/` from older versions is no longer used.
+!!! note "Themes have moved since Redmine 6"
+    Redmine 6 and 7 read themes from `REDMINE_ROOT/themes/`. The directory `public/themes/` from older versions is no longer used.
 
 ## 2. Create the database tables
 

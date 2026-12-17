@@ -1,6 +1,6 @@
 # Redmine Friendly Theme
 
-A modern theme for Redmine 6. It replaces the top menu with a sidebar, shows statuses as coloured pills and people as avatars, and turns the issue list into cards on phones.
+A modern theme for Redmine 6 and 7. It replaces the top menu with a sidebar, shows statuses as coloured pills and people as avatars, and turns the issue list into cards on phones.
 
 ![Issue list with sidebar navigation, coloured status pills, assignee avatars and highlighted due dates](../images/theme-issue-list.png)
 

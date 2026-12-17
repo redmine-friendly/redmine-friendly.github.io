@@ -1,6 +1,6 @@
 # Support installation
 
-Requirements: Redmine 6.0 or newer, and the [Theme](../theme/installation.md) for the popup, the inline add row and the issue panel. Keep both on releases of the same date.
+Requirements: Redmine 6.0, 6.1 or 7.0, and the [Theme](../theme/installation.md) for the popup, the inline add row and the issue panel. Keep both on releases of the same date.
 
 1. Unpack the [release zip](https://github.com/redmine-friendly/redmine_friendly_support/releases/latest) into `REDMINE_ROOT/plugins/`, or clone the repository:
 

@@ -89,6 +89,6 @@ html.rf body.controller-issues.action-index table.issues td.id { display: table-
 
 ## For theme developers
 
-- In Redmine 6 the `application.css` of a theme replaces the core file. The theme therefore starts with `@import url(/application.css);`. Do not remove that line, or the pages lose the core styles.
+- Since Redmine 6 the `application.css` of a theme replaces the core file. The theme therefore starts with `@import url(/application.css);`. Do not remove that line, or the pages lose the core styles.
 - The script adds the class `rf` to `<html>`, and every change of the layout depends on it. When the script does not run, nothing is hidden or moved.
 - There is no build step. The files in the repository are the files the browser gets.

@@ -1,6 +1,6 @@
 # Checklists installation
 
-Requirements: Redmine 6.0 or newer and PostgreSQL. Other databases are not tested yet.
+Requirements: Redmine 6.0, 6.1 or 7.0 and PostgreSQL. Other databases are not tested yet.
 
 1. Unpack the [release zip](https://github.com/redmine-friendly/redmine_friendly_checklists/releases/latest) into `REDMINE_ROOT/plugins/`, or clone the repository:
 

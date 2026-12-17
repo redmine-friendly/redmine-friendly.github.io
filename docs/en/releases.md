@@ -12,7 +12,9 @@ This documentation describes these versions:
 
 | Theme | Support | Checklists | My Work | Recurring Tasks |
 |---|---|---|---|---|
-| 0.11.1 | 0.26.1 | 0.6.0 | 0.8.1 | 0.2.0 |
+| 0.12.0 | 0.26.2 | 0.6.1 | 0.8.2 | 0.2.1 |
+
+All of them work with Redmine 6.0, 6.1 and 7.0.
 
 To hear about new versions, choose **Watch > Custom > Releases** in the repository on GitHub.
 

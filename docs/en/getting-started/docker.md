@@ -1,6 +1,6 @@
 # Docker
 
-This page runs Redmine with all products in the [official Redmine image](https://hub.docker.com/_/redmine) and PostgreSQL. The setup was tested with `redmine:6.1.5` and `postgres:16-alpine`.
+This page runs Redmine with all products in the [official Redmine image](https://hub.docker.com/_/redmine) and PostgreSQL. The setup was tested with `redmine:6.1.5`, `redmine:7.0.4` and `postgres:16-alpine`.
 
 ## New instance
 

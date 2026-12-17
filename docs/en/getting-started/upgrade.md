@@ -37,4 +37,8 @@ docker compose restart redmine
 
 ## Upgrade of Redmine
 
-Products for Redmine 6 need Redmine 6.0 or newer. After an upgrade of Redmine run the same commands as in step 4.
+The same releases work with Redmine 6.0, 6.1 and 7.0, so you do not need a different download for each version.
+
+Before you move from Redmine 6 to 7, install at least these versions: Theme 0.12.0, Support 0.26.2, Checklists 0.6.1, My Work 0.8.2 and Recurring Tasks 0.2.1. With an older theme the sidebar is missing on Redmine 7. Check that your other plugins support Redmine 7 too.
+
+After an upgrade of Redmine run the same commands as in step 4.

@@ -11,7 +11,7 @@ Every product is installed on its own. Start with what you need and add the rest
 
 ## Requirements
 
-- Redmine 6.0 or newer. The products are developed and tested on Redmine 6.1.5.
+- Redmine 6.0, 6.1 or 7.0. The products are tested on Redmine 6.1.5 and 7.0.4.
 - PostgreSQL. Other databases supported by Redmine are not tested yet.
 - Access to the server: you need to copy files, run `rake` and restart Redmine.
 

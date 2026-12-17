@@ -1,5 +1,5 @@
 ---
-title: Redmine Friendly – theme and plugins for Redmine 6
+title: Redmine Friendly – theme and plugins for Redmine 6 and 7
 hide:
   - navigation
   - toc
@@ -7,7 +7,7 @@ hide:
 
 # Make Redmine friendlier
 
-<p class="rf-lead" markdown>Redmine Friendly is a theme and a set of plugins for <a href="https://www.redmine.org/">Redmine</a> 6. They give Redmine a clear modern look and add quick ways to work with issues, made with people outside IT in mind. Nothing patches Redmine core files.</p>
+<p class="rf-lead" markdown>Redmine Friendly is a theme and a set of plugins for <a href="https://www.redmine.org/">Redmine</a> 6 and 7. They give Redmine a clear modern look and add quick ways to work with issues, made with people outside IT in mind. Nothing patches Redmine core files.</p>
 
 [Install](getting-started/index.md){ .md-button .md-button--primary }
 [View on GitHub](https://github.com/redmine-friendly){ .md-button }
